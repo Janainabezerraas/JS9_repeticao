@@ -1,0 +1,12 @@
+const leia = require("readline-sync")
+let numero, somaPositivos;
+somaPositivos = 0;
+
+do {
+    numero = leia.questionInt("Digite um numero: ");
+    if (numero > 0){
+        somaPositivos = somaPositivos + numero
+    }
+} while (numero != 0);
+
+console.log("A soma dos positivos e", somaPositivos);
